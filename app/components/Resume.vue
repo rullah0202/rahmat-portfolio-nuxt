@@ -1,11 +1,14 @@
 <template>
   <section id="resume" class="py-16 md:py-20 bg-white">
     <div class="container mx-auto px-4 max-w-6xl">
+      
+      <!-- Section Title (Center Aligned) -->
       <div class="text-center mb-12 md:mb-16">
         <h2 class="text-3xl md:text-4xl font-semibold font-poppins capitalize mb-3 text-gray-800 tracking-wider">Resume</h2>
         <div class="w-14 h-[3px] bg-blue-600 mx-auto"></div>
       </div>
 
+      <!-- Experience & Education Grid -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
         <!-- Education -->
         <div>
@@ -40,6 +43,17 @@
           </div>
         </div>
       </div>
+
+      <!-- Download CV Button (Bottom Right) -->
+      <div class="mt-12 flex justify-end">
+        <a 
+          href="https://docs.google.com/document/d/1vkuwd7UYP6VaBi5L5n6cZYyRk1s86EY5tFCfeuySDkQ/export?format=pdf" 
+          class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium text-[15px] md:text-base rounded-full shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center gap-2"
+        >
+          <i class="bi bi-download text-lg"></i> Download CV
+        </a>
+      </div>
+
     </div>
   </section>
 </template>
