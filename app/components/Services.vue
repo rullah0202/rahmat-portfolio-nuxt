@@ -1,3 +1,4 @@
+<!-- File: components/Services.vue -->
 <template>
   <section id="services" class="py-16 md:py-24 bg-gray-50">
     <div class="container mx-auto px-4 max-w-6xl">
@@ -11,9 +12,9 @@
           <div class="w-20 h-20 md:w-24 md:h-24 mx-auto border-[4px] md:border-[5px] border-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:border-blue-600 transition-colors duration-300">
             <i class="bi bi-code-slash text-3xl md:text-4xl text-blue-600"></i>
           </div>
-          <h3 class="text-xl md:text-2xl font-semibold mb-3 text-gray-800">Web development</h3>
+          <h3 class="text-xl md:text-2xl font-semibold mb-3 text-gray-800">Full-Stack Web & E-Commerce</h3>
           <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">
-            Building fast, SEO-friendly websites. Providing end-to-end solutions using Vue, Nuxt, and Laravel.
+            Building blazing-fast, SEO-optimized web applications, multi-vendor marketplaces, and PWA e-commerce stores using Laravel, Vue 3, Inertia.js, and Nuxt.
           </p>
         </div>
 
@@ -21,9 +22,9 @@
           <div class="w-20 h-20 md:w-24 md:h-24 mx-auto border-[4px] md:border-[5px] border-blue-600/20 rounded-full flex items-center justify-center mb-6 group-hover:border-blue-600 transition-colors duration-300">
             <i class="bi bi-terminal text-3xl md:text-4xl text-blue-600"></i>
           </div>
-          <h3 class="text-xl md:text-2xl font-semibold mb-3 text-gray-800">Software development</h3>
+          <h3 class="text-xl md:text-2xl font-semibold mb-3 text-gray-800">Custom ERP, Inventory & POS Software</h3>
           <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">
-            No more Excel hassles. I build Inventory, POS, and CRM software. From Idea to Live Product.
+            No more Excel hassles. I develop enterprise Multi-Warehouse Inventory Management Systems (IMS), FIFO/FEFO Batch Accounting, Barcode POS Terminals, and B2B Invoicing ERP software.
           </p>
         </div>
       </div>

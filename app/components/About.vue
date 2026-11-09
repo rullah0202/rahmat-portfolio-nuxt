@@ -12,7 +12,7 @@
               </div>
               <div class="space-y-3 text-[15px] md:text-base">
                 <p><strong class="text-gray-800">Name: </strong><span class="text-gray-600">Rahmat Ullah</span></p>
-                <p><strong class="text-gray-800">Profile: </strong><span class="text-gray-600">Senior Laravel Developer</span></p>
+                <p><strong class="text-gray-800">Profile: </strong><span class="text-gray-600">Senior Full-Stack Laravel Developer</span></p>
                 <p><strong class="text-gray-800">Email: </strong><span class="text-gray-600">rullah0202@gmail.com</span></p>
                 <p><strong class="text-gray-800">Phone: </strong><span class="text-gray-600">(880) 1915-810202</span></p>
               </div>
@@ -54,7 +54,7 @@
             </h4>
             
             <p class="text-gray-600 leading-relaxed mb-4 text-[15px] md:text-base">
-              Senior Laravel Developer with 7+ years experience. I have experience in the following areas: HTML 5 | CSS3 | Bootstrap5 | Tailwind | JavaScript | jQuery | Ajax | Vue | Nuxt | Pinia | PHP | Laravel | MySQL
+              Senior Full-Stack Laravel Developer with 7+ years experience. I have experience in the following areas: HTML 5 | CSS3 | Bootstrap5 | Tailwind | JavaScript | jQuery | Ajax | Vue | Nuxt | Pinia | PHP | Laravel | MySQL
             </p>
             <p class="text-gray-600 leading-relaxed text-[15px] md:text-base">
               My core competency lies in complete end-end management of a new website development project, and I build fast, secure websites, Software development from the ground up for you or your business. Let's turn your idea into a working product.

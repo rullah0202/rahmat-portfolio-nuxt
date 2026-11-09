@@ -31,7 +31,7 @@ const typedElement = ref(null)
 
 onMounted(() => {
   new Typed(typedElement.value, {
-    strings: ['Laravel', 'Web Developer', 'Software Developer'],
+    strings: ['Senior Full-Stack Laravel Developer', 'Web Developer', 'Software Developer'],
     typeSpeed: 80,
     backSpeed: 50,
     backDelay: 1500,
