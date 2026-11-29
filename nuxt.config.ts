@@ -1,21 +1,44 @@
+// File: nuxt.config.ts
 export default defineNuxtConfig({
-  ssr: false,
+  ssr: true,
   modules: ['@nuxtjs/tailwindcss'],
+  nitro: {
+    prerender: {
+      routes: ['/'],
+    },
+  },
   app: {
     head: {
-      title: 'Rahmat Ullah - Portfolio',
+      htmlAttrs: {
+        lang: 'en',
+      },
+      charset: 'utf-8',
+      viewport: 'width=device-width, initial-scale=1',
+      title: 'Rahmat Ullah | Senior Laravel & Vue Developer | Custom ERP, Inventory & POS Software',
       meta: [
-        { name: 'description', content: 'Senior Laravel, Vue & Nuxt Developer' }
+        {
+          name: 'description',
+          content:
+            'Senior Full-Stack Laravel, Vue & Nuxt Developer (7+ Years) backed by nearly 20 years of cross-industry IT & Enterprise Management experience. Creator of Enterprise IMS & Barcode POS ERP.',
+        },
+        { name: 'theme-color', content: '#0b0f19' },
       ],
       link: [
+        { rel: 'canonical', href: 'https://rullah.com/' },
         // Google Fonts
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap' },
+        {
+          rel: 'stylesheet',
+          href: 'https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap',
+        },
         // Bootstrap Icons (CDN)
-        { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css' }
-      ]
-    }
+        {
+          rel: 'stylesheet',
+          href: 'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css',
+        },
+      ],
+    },
   },
   compatibilityDate: '2024-10-08',
 })

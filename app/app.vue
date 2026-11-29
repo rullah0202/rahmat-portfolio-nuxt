@@ -14,10 +14,11 @@
   </div>
 
   <!-- WhatsApp Floating Button -->
-  <a 
-    href="https://wa.me/8801915810202" 
-    target="_blank" 
+  <a
+    href="https://wa.me/8801915810202?text=Hi%20Rahmat%20Ullah,%20I%20visited%20rullah.com%20and%20would%20like%20to%20discuss%20a%20software%20or%20web%20project."
+    target="_blank"
     rel="noopener"
+    aria-label="Chat with Rahmat Ullah on WhatsApp"
     class="fixed bottom-6 right-6 z-[99] bg-[#25D366] text-white w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center text-2xl md:text-3xl shadow-xl hover:bg-[#128C7E] hover:-translate-y-1 hover:scale-110 transition-all duration-300 cursor-pointer"
     title="Chat with me on WhatsApp"
   >
@@ -28,36 +29,99 @@
 <script setup>
 import { useSeoMeta, useHead } from '#imports'
 
+const siteTitle = 'Rahmat Ullah | Senior Laravel & Vue Developer | Custom ERP, Inventory & POS Software'
+const siteDescription =
+  'Senior Full-Stack Laravel, Vue.js & Nuxt Developer (7+ years) backed by nearly 20 years of cross-industry IT & management experience. Creator of Enterprise Multi-Warehouse Inventory (IMS) & Barcode POS ERP.'
+const ogImageUrl = 'https://rullah.com/assets/img/portfolio/inv.png'
+
 useSeoMeta({
-  title: 'Rahmat Ullah | Senior Laravel & Vue Developer | Custom ERP, Inventory & POS Software',
-  description: 'Senior Full-Stack Laravel, Vue.js & Nuxt Developer with 7+ years experience. Creator of Enterprise Multi-Warehouse Inventory Management System (IMS), Barcode POS, and E-commerce Software.',
-  keywords: 'Rahmat Ullah, Senior Laravel Developer, Vue.js Developer, Nuxt Developer, Inventory Management System Laravel, Multi-Warehouse POS Software, FIFO FEFO Inventory ERP, Custom ERP Software Developer, Web Developer Bangladesh',
+  title: siteTitle,
+  description: siteDescription,
+  keywords:
+    'Rahmat Ullah, Senior Laravel Developer, Vue.js Developer, Nuxt Developer, Laravel Inventory Management System, Multi-Warehouse POS Software, FIFO FEFO Inventory ERP, Custom ERP Software Developer, Full Stack Web Developer Bangladesh',
+  author: 'Rahmat Ullah',
+  robots: 'index, follow',
   ogTitle: 'Rahmat Ullah — Senior Laravel Developer & Enterprise ERP/POS Creator',
-  ogDescription: 'Explore live demos of Multi-Warehouse Inventory Management (IMS), Fast Barcode POS, and Full-Stack E-commerce systems built with Laravel, Vue & Nuxt.',
-  ogUrl: 'https://rullah.com',
+  ogDescription:
+    'Try live demos of Multi-Warehouse Inventory Management (IMS), Fast Barcode POS ERP, and custom Laravel/Vue web applications. Ready-to-deploy software & custom development.',
+  ogUrl: 'https://rullah.com/',
+  ogSiteName: 'Rahmat Ullah Portfolio',
   ogType: 'website',
+  ogImage: ogImageUrl,
+  twitterCard: 'summary_large_image',
+  twitterTitle: 'Rahmat Ullah — Senior Laravel & Vue Developer | Enterprise IMS & POS ERP',
+  twitterDescription:
+    'Multi-Warehouse Inventory, FIFO/FEFO Batch Accounting, Barcode POS ERP & Custom Laravel/Vue Development.',
+  twitterImage: ogImageUrl,
 })
 
-// Inject JSON-LD Structured Data so Google indexes both your Developer Profile and your Enterprise IMS Software
+// Combined JSON-LD Structured Data (Person + WebSite + Flagship SoftwareApplication)
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://rullah.com/#website',
+      url: 'https://rullah.com/',
+      name: 'Rahmat Ullah — Senior Laravel & Vue Developer',
+      description: siteDescription,
+    },
+    {
+      '@type': 'Person',
+      '@id': 'https://rullah.com/#person',
+      name: 'Rahmat Ullah',
+      url: 'https://rullah.com/',
+      image: 'https://rullah.com/assets/img/profile-img.webp',
+      jobTitle: 'Senior Full-Stack Laravel & Vue Developer',
+      description: siteDescription,
+      email: 'mailto:rullah0202@gmail.com',
+      telephone: '+8801915810202',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '36/1/B, Shah Ali Bagh, Mirpur-1',
+        addressLocality: 'Dhaka',
+        addressCountry: 'BD',
+      },
+      sameAs: [
+        'https://www.linkedin.com/in/rullah0202/',
+        'https://x.com/rullah0202',
+        'https://www.facebook.com/rullah0202',
+        'https://www.instagram.com/rullah0202/',
+      ],
+      knowsAbout: [
+        'Laravel',
+        'Vue.js',
+        'Nuxt',
+        'Inertia.js',
+        'MySQL',
+        'Enterprise Resource Planning (ERP)',
+        'Inventory Management Systems (IMS)',
+        'Point of Sale (POS) Software',
+        'E-Commerce Development',
+      ],
+    },
+    {
+      '@type': 'SoftwareApplication',
+      '@id': 'https://inv.rullah.com/#software',
+      name: 'Enterprise IMS & Multi-Warehouse Barcode POS ERP',
+      operatingSystem: 'Web, Cloud, PWA',
+      applicationCategory: 'BusinessApplication',
+      description:
+        'Enterprise Multi-Warehouse & Single-Store Inventory Management System with FIFO/FEFO Batch Valuation, Physical Rack/Bin Locator, Bulk-to-Base UoM Conversion, B2B Invoicing, and Fast Barcode POS built with Laravel 12 & Vue 3.',
+      url: 'https://inv.rullah.com/',
+      image: ogImageUrl,
+      author: {
+        '@id': 'https://rullah.com/#person',
+      },
+    },
+  ],
+}
+
 useHead({
   script: [
     {
       type: 'application/ld+json',
-      children: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'SoftwareApplication',
-        name: 'Enterprise IMS & Multi-Warehouse POS ERP',
-        operatingSystem: 'Web / Cloud',
-        applicationCategory: 'BusinessApplication',
-        description: 'Enterprise Multi-Warehouse Inventory Management System with FIFO/FEFO Batch Valuation, Rack/Bin Coordinates, B2B Invoicing, and Fast Barcode POS built with Laravel & Vue 3.',
-        url: 'https://inv.rullah.com',
-        author: {
-          '@type': 'Person',
-          name: 'Rahmat Ullah',
-          jobTitle: 'Senior Laravel Developer',
-          url: 'https://rullah.com',
-        },
-      }),
+      innerHTML: JSON.stringify(structuredData),
     },
   ],
 })
