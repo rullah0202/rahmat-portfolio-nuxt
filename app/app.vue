@@ -29,29 +29,29 @@
 <script setup>
 import { useSeoMeta, useHead } from '#imports'
 
-const siteTitle = 'Rahmat Ullah | Senior Laravel & Vue Developer | Custom ERP, Inventory & POS Software'
+const siteTitle = 'Rahmat Ullah | Senior Laravel & Nuxt.js Developer | Custom ERP, Inventory & POS Software'
 const siteDescription =
-  'Senior Full-Stack Laravel, Vue.js & Nuxt Developer (7+ years) backed by nearly 20 years of cross-industry IT & management experience. Creator of Enterprise Multi-Warehouse Inventory (IMS) & Barcode POS ERP.'
+  'Senior Full-Stack Laravel & Nuxt.js Developer (7+ years, with Inertia.js & Vue 3) backed by nearly 20 years of cross-industry IT & management experience. Creator of Enterprise Multi-Warehouse Inventory (IMS) & Barcode POS ERP.'
 const ogImageUrl = 'https://rullah.com/assets/img/portfolio/inv.png'
 
 useSeoMeta({
   title: siteTitle,
   description: siteDescription,
   keywords:
-    'Rahmat Ullah, Senior Laravel Developer, Vue.js Developer, Nuxt Developer, Laravel Inventory Management System, Multi-Warehouse POS Software, FIFO FEFO Inventory ERP, Custom ERP Software Developer, Full Stack Web Developer Bangladesh',
+    'Rahmat Ullah, Senior Laravel Developer, Nuxt.js Developer, Inertia.js Developer, Vue.js Developer, Laravel Inventory Management System, Multi-Warehouse POS Software, FIFO FEFO Inventory ERP, Custom ERP Software Developer, Full Stack Web Developer Bangladesh',
   author: 'Rahmat Ullah',
   robots: 'index, follow',
-  ogTitle: 'Rahmat Ullah — Senior Laravel Developer & Enterprise ERP/POS Creator',
+  ogTitle: 'Rahmat Ullah — Senior Laravel & Nuxt.js Developer | Enterprise ERP/POS Creator',
   ogDescription:
-    'Try live demos of Multi-Warehouse Inventory Management (IMS), Fast Barcode POS ERP, and custom Laravel/Vue web applications. Ready-to-deploy software & custom development.',
+    'Try live demos of Multi-Warehouse Inventory Management (IMS), Fast Barcode POS ERP, and custom Laravel & Nuxt.js web applications. Ready-to-deploy software & custom development.',
   ogUrl: 'https://rullah.com/',
   ogSiteName: 'Rahmat Ullah Portfolio',
   ogType: 'website',
   ogImage: ogImageUrl,
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Rahmat Ullah — Senior Laravel & Vue Developer | Enterprise IMS & POS ERP',
+  twitterTitle: 'Rahmat Ullah — Senior Laravel & Nuxt.js Developer | Enterprise IMS & POS ERP',
   twitterDescription:
-    'Multi-Warehouse Inventory, FIFO/FEFO Batch Accounting, Barcode POS ERP & Custom Laravel/Vue Development.',
+    'Multi-Warehouse Inventory, FIFO/FEFO Batch Accounting, Barcode POS ERP & Custom Laravel / Nuxt.js Development.',
   twitterImage: ogImageUrl,
 })
 
@@ -63,7 +63,7 @@ const structuredData = {
       '@type': 'WebSite',
       '@id': 'https://rullah.com/#website',
       url: 'https://rullah.com/',
-      name: 'Rahmat Ullah — Senior Laravel & Vue Developer',
+      name: 'Rahmat Ullah — Senior Laravel & Nuxt.js Developer',
       description: siteDescription,
     },
     {
@@ -72,7 +72,7 @@ const structuredData = {
       name: 'Rahmat Ullah',
       url: 'https://rullah.com/',
       image: 'https://rullah.com/assets/img/profile-img.webp',
-      jobTitle: 'Senior Full-Stack Laravel & Vue Developer',
+      jobTitle: 'Senior Full-Stack Laravel & Nuxt.js Developer',
       description: siteDescription,
       email: 'mailto:rullah0202@gmail.com',
       telephone: '+8801915810202',
@@ -90,9 +90,9 @@ const structuredData = {
       ],
       knowsAbout: [
         'Laravel',
-        'Vue.js',
-        'Nuxt',
+        'Nuxt.js',
         'Inertia.js',
+        'Vue.js',
         'MySQL',
         'Enterprise Resource Planning (ERP)',
         'Inventory Management Systems (IMS)',
@@ -107,7 +107,7 @@ const structuredData = {
       operatingSystem: 'Web, Cloud, PWA',
       applicationCategory: 'BusinessApplication',
       description:
-        'Enterprise Multi-Warehouse & Single-Store Inventory Management System with FIFO/FEFO Batch Valuation, Physical Rack/Bin Locator, Bulk-to-Base UoM Conversion, B2B Invoicing, and Fast Barcode POS built with Laravel 12 & Vue 3.',
+        'Enterprise Multi-Warehouse & Single-Store Inventory Management System with FIFO/FEFO Batch Valuation, Physical Rack/Bin Locator, Bulk-to-Base UoM Conversion, B2B Invoicing, and Fast Barcode POS built with Laravel 12, Inertia.js & Vue 3.',
       url: 'https://inv.rullah.com/',
       image: ogImageUrl,
       author: {

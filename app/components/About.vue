@@ -11,7 +11,7 @@
               <div class="w-36 sm:w-32 shrink-0">
                 <img
                   src="/assets/img/profile-img.webp"
-                  alt="Rahmat Ullah - Senior Full-Stack Laravel Developer"
+                  alt="Rahmat Ullah - Senior Full-Stack Laravel & Nuxt.js Developer"
                   class="w-full rounded-xl shadow-sm object-cover border border-gray-100"
                 />
               </div>
@@ -22,7 +22,7 @@
                 </p>
                 <p>
                   <strong class="text-gray-900">Role: </strong>
-                  <span class="text-gray-600">Senior Full-Stack Laravel &amp; Vue Developer</span>
+                  <span class="text-gray-600">Senior Full-Stack Laravel &amp; Nuxt.js Developer</span>
                 </p>
                 <p>
                   <strong class="text-gray-900">Email: </strong>
@@ -72,11 +72,11 @@
               </h2>
 
               <p class="text-gray-600 leading-relaxed mb-4 text-[15px] md:text-base">
-                I am a <strong class="text-gray-800">Senior Full-Stack Laravel &amp; Vue Developer with 7+ years of hands-on software engineering experience</strong>, backed by <strong class="text-gray-800">nearly 20 years of professional experience across IT management, telecom, web operations, and corporate technology leadership</strong>.
+                I am a <strong class="text-gray-800">Senior Full-Stack Laravel &amp; Nuxt.js Developer with 7+ years of hands-on software engineering experience</strong>, backed by <strong class="text-gray-800">nearly 20 years of professional experience across IT management, telecom, web operations, and corporate technology leadership</strong>.
               </p>
 
               <p class="text-gray-600 leading-relaxed mb-4 text-[15px] md:text-base">
-                Because I have worked both as a hands-on developer and as a former Head of IT and Web Manager, I don't just write code—I understand real business operations, inventory control, financial accuracy, and scalable architecture. I specialize in <strong class="text-gray-800">Laravel, Vue 3, Inertia.js, Nuxt, Pinia, Tailwind CSS, and MySQL</strong>.
+                Because I have worked both as a hands-on developer and as a former Head of IT and Web Manager, I don't just write code—I understand real business operations, inventory control, financial accuracy, and scalable architecture. I specialize in <strong class="text-gray-800">Laravel, Nuxt.js, Inertia.js (Vue 3), Pinia, Tailwind CSS, and MySQL</strong>.
               </p>
 
               <p class="text-gray-600 leading-relaxed text-[15px] md:text-base">
@@ -88,7 +88,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 pt-6 border-t border-gray-100">
               <div class="p-4 rounded-xl bg-gray-50 border border-gray-100 text-center sm:text-left">
                 <div class="text-2xl font-bold text-blue-600 font-poppins">7+ Years</div>
-                <div class="text-xs font-medium text-gray-600 mt-0.5">Laravel, Vue &amp; Nuxt Development</div>
+                <div class="text-xs font-medium text-gray-600 mt-0.5">Laravel, Nuxt.js &amp; Inertia.js</div>
               </div>
               <div class="p-4 rounded-xl bg-gray-50 border border-gray-100 text-center sm:text-left">
                 <div class="text-2xl font-bold text-blue-600 font-poppins">~20 Years</div>
@@ -115,7 +115,7 @@ const skillGroups = [
   },
   {
     label: 'Frontend & UI',
-    items: ['Vue 3', 'Nuxt', 'Inertia.js', 'Pinia', 'JavaScript (ES6+)', 'Tailwind CSS', 'Bootstrap 5', 'PWA'],
+    items: ['Nuxt.js', 'Inertia.js', 'Vue 3', 'Pinia', 'JavaScript (ES6+)', 'Tailwind CSS', 'Bootstrap 5', 'PWA'],
   },
   {
     label: 'Specialized Solutions',

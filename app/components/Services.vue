@@ -72,7 +72,7 @@
               <i class="bi bi-code-slash text-2xl md:text-3xl text-blue-600"></i>
             </div>
             <span class="inline-block px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 text-[11px] font-bold uppercase tracking-wider mb-3">
-              Laravel • Vue • Nuxt
+              Laravel • Nuxt.js • Inertia.js
             </span>
             <h3 class="text-lg md:text-xl font-bold mb-3 text-gray-900 font-poppins">
               Full-Stack Web &amp; E-Commerce

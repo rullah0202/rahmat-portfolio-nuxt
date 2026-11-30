@@ -4,7 +4,7 @@
     <div class="absolute inset-0 z-0">
       <img
         src="/assets/img/hero-img.webp"
-        alt="Rahmat Ullah - Senior Full-Stack Laravel & Vue Developer"
+        alt="Rahmat Ullah - Senior Full-Stack Laravel & Nuxt.js Developer"
         class="w-full h-full object-cover"
       />
       <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-[#0b0f19]/90"></div>
@@ -13,7 +13,7 @@
     <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-4 w-full max-w-4xl mx-auto">
       <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-xs md:text-sm font-medium text-blue-200 mb-5">
         <i class="bi bi-patch-check-fill text-blue-400"></i>
-        <span>7+ Years Laravel &amp; Vue • Nearly 20 Years Across IT &amp; Industry Sectors</span>
+        <span>7+ Years Laravel &amp; Nuxt.js • Nearly 20 Years Across IT &amp; Industry Sectors</span>
       </span>
 
       <h1 class="text-4xl sm:text-5xl md:text-[68px] font-bold font-poppins mb-4 leading-tight drop-shadow-lg">
@@ -65,7 +65,7 @@ onMounted(() => {
     strings: [
       'Senior Full-Stack Laravel Developer',
       'Enterprise ERP &amp; POS Architect',
-      'Vue.js &amp; Nuxt Specialist',
+      'Nuxt.js &amp; Inertia.js Specialist',
     ],
     typeSpeed: 70,
     backSpeed: 45,

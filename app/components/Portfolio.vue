@@ -9,7 +9,7 @@
         </h2>
         <div class="w-14 h-[3px] bg-blue-600 mx-auto mb-4"></div>
         <p class="text-gray-600 text-sm md:text-base max-w-2xl mx-auto">
-          Ready-to-deploy enterprise ERP &amp; POS software alongside custom full-stack web applications engineered with Laravel, Vue &amp; Nuxt.
+          Ready-to-deploy enterprise ERP &amp; POS software alongside custom full-stack web applications engineered with Laravel, Nuxt.js &amp; Inertia.js.
         </p>
       </div>
 
@@ -217,7 +217,7 @@
             Want to Buy a Ready System or Build Custom Software?
           </h3>
           <p class="text-gray-300 text-xs md:text-sm max-w-2xl">
-            Get the Enterprise IMS &amp; POS deployed on your domain with your branding, or hire me to architect a tailored Laravel &amp; Vue ERP, SaaS, or E-commerce platform from scratch.
+            Get the Enterprise IMS &amp; POS deployed on your domain with your branding, or hire me to architect a tailored Laravel &amp; Nuxt.js ERP, SaaS, or E-commerce platform from scratch.
           </p>
         </div>
         <div class="flex flex-wrap justify-center gap-3 shrink-0">
@@ -306,7 +306,7 @@ const flagshipSoftware = {
   badge: 'Flagship ERP & POS',
   longDesc:
     'A complete Multi-Branch & Single-Store Inventory Management System (IMS) and Barcode Point of Sale (POS) built with Laravel 12, Vue 3, Inertia.js, Pinia & Tailwind CSS. Engineered for wholesale distributors, retail chains, and warehouse operations.',
-  seoAlt: 'Enterprise Multi-Warehouse Inventory Management System and Barcode POS ERP Software in Laravel and Vue',
+  seoAlt: 'Enterprise Multi-Warehouse Inventory Management System and Barcode POS ERP Software in Laravel, Inertia.js and Vue',
   img: '/assets/img/portfolio/inv.png',
   link: 'https://inv.rullah.com/',
   highlights: [
@@ -343,7 +343,7 @@ const webItems = [
   },
   {
     title: 'Demo Boutique (Storefront & Admin)',
-    stack: 'Laravel • Vue/Nuxt',
+    stack: 'Laravel • Nuxt / Vue',
     desc: 'Full-stack e-commerce platform featuring decoupled customer storefront and dedicated administration dashboard.',
     seoAlt: 'Full-Stack Boutique E-commerce Storefront and Admin Panel',
     category: 'web',

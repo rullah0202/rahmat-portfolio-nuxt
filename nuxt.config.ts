@@ -14,12 +14,12 @@ export default defineNuxtConfig({
       },
       charset: 'utf-8',
       viewport: 'width=device-width, initial-scale=1',
-      title: 'Rahmat Ullah | Senior Laravel & Vue Developer | Custom ERP, Inventory & POS Software',
+      title: 'Rahmat Ullah | Senior Laravel & Nuxt.js Developer | Custom ERP, Inventory & POS Software',
       meta: [
         {
           name: 'description',
           content:
-            'Senior Full-Stack Laravel, Vue & Nuxt Developer (7+ Years) backed by nearly 20 years of cross-industry IT & Enterprise Management experience. Creator of Enterprise IMS & Barcode POS ERP.',
+            'Senior Full-Stack Laravel & Nuxt.js Developer (7+ Years, with Inertia.js & Vue 3) backed by nearly 20 years of cross-industry IT & Enterprise Management experience. Creator of Enterprise IMS & Barcode POS ERP.',
         },
         { name: 'theme-color', content: '#0b0f19' },
       ],

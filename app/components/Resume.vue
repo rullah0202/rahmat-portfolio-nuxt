@@ -10,7 +10,7 @@
         </h2>
         <div class="w-14 h-[3px] bg-blue-600 mx-auto mb-4"></div>
         <p class="text-gray-600 text-sm md:text-base max-w-2xl mx-auto">
-          7+ years of Full-Stack Laravel &amp; Vue software engineering backed by nearly 20 years of IT leadership, web management, and corporate operations.
+          7+ years of Full-Stack Laravel &amp; Nuxt.js software engineering backed by nearly 20 years of IT leadership, web management, and corporate operations.
         </p>
       </div>
 
@@ -128,12 +128,12 @@ const education = [
 
 const experience = [
   {
-    role: 'Senior Full-Stack Laravel / Vue / Nuxt Developer',
+    role: 'Senior Full-Stack Laravel & Nuxt.js Developer',
     duration: 'July 2020 – Present',
     company: 'Freelance & Independent Software Architect',
     tasks: [
       'Architected Enterprise Multi-Warehouse Inventory (IMS) & Barcode POS ERP software with FIFO/FEFO batch valuation, multi-branch isolation, and PWA support.',
-      'Delivered full-stack e-commerce platforms, multi-vendor marketplaces, and custom web portals using Laravel, Vue 3, Inertia.js, Nuxt, and MySQL.',
+      'Delivered full-stack e-commerce platforms, multi-vendor marketplaces, and custom web portals using Laravel, Nuxt.js, Inertia.js (Vue 3), and MySQL.',
       'Managed end-to-end deployment, server optimization, RBAC security, and client-specific customization.',
     ],
   },
