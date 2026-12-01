@@ -8,7 +8,7 @@
         </h2>
         <div class="w-14 h-[3px] bg-blue-600 mx-auto mb-4"></div>
         <p class="text-gray-600 text-sm md:text-base max-w-2xl mx-auto">
-          Whether you need a ready-to-launch Inventory &amp; POS ERP or a custom web application built from scratch, I deliver end-to-end production solutions.
+          Whether you need a ready-to-launch ERP, POS, or Luxury E-Commerce platform—or a custom web application built from scratch—I deliver end-to-end production solutions.
         </p>
       </div>
 
@@ -23,17 +23,17 @@
               Fast 24–72h Launch
             </span>
             <h3 class="text-lg md:text-xl font-bold mb-3 text-gray-900 font-poppins">
-              Ready ERP &amp; POS Deployment
+              Ready ERP, POS &amp; E-Commerce
             </h3>
             <p class="text-sm md:text-[15px] text-gray-600 leading-relaxed mb-6">
-              Deploy my proven Enterprise IMS &amp; Barcode POS software directly on your domain &amp; server—complete with your branding, currency, branch setup, and custom workflow tweaks.
+              Deploy my proven Enterprise IMS &amp; Barcode POS ERP or Luxury Boutique E-Commerce (with 2FA Admin Panel) directly on your domain &amp; server—complete with your branding and workflow setup.
             </p>
           </div>
           <a
             href="#portfolio"
             class="inline-flex items-center justify-center gap-1.5 text-xs md:text-sm font-semibold text-blue-600 hover:text-blue-700 group-hover:underline"
           >
-            <span>Try Live Demo</span>
+            <span>Try Live Demos</span>
             <i class="bi bi-arrow-right"></i>
           </a>
         </div>
@@ -72,13 +72,13 @@
               <i class="bi bi-code-slash text-2xl md:text-3xl text-blue-600"></i>
             </div>
             <span class="inline-block px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 text-[11px] font-bold uppercase tracking-wider mb-3">
-              Laravel • Nuxt.js • Inertia.js
+              Laravel • Nuxt.js • 2FA Security
             </span>
             <h3 class="text-lg md:text-xl font-bold mb-3 text-gray-900 font-poppins">
               Full-Stack Web &amp; E-Commerce
             </h3>
             <p class="text-sm md:text-[15px] text-gray-600 leading-relaxed mb-6">
-              Building fast, SEO-friendly web applications, multi-vendor marketplaces, REST APIs, and PWA e-commerce stores engineered for security, speed, and long-term maintainability.
+              Building fast, SEO-friendly SSR web applications, luxury D2C storefronts, multi-vendor marketplaces, REST APIs, and PWA stores secured with RBAC &amp; Two-Factor Authentication (2FA).
             </p>
           </div>
           <a
