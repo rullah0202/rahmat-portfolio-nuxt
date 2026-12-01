@@ -409,7 +409,7 @@ const flagshipProducts = [
       'Built-in Customer CRM Directory & Centralized Support Ticket Inbox',
       'One-Click PDF & Excel Report Exports + Instant Ctrl+K Command Search',
       'Customer Wishlist, Order Tracking Page, Store Locator & Installable PWA',
-      'Zero Monthly Shopify/Platform Fees with Full Source Code Ownership',
+      'No Monthly Platform Subscription Fees — Self-Hosted on Your Own Server',
     ],
   },
 ]
